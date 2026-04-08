@@ -1,0 +1,25 @@
+# ─── Smart Stock Analyzer — Requirements ───────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+# Run app with:  streamlit run app.py
+
+# ── Core Framework ──────────────────────────────────────────────────────────────
+streamlit>=1.33.0
+
+# ── Data Fetching ───────────────────────────────────────────────────────────────
+yfinance>=0.2.38              # Yahoo Finance stock data
+
+# ── Data Manipulation ──────────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.26.0
+
+# ── Machine Learning ────────────────────────────────────────────────────────────
+scikit-learn>=1.4.0           # LinearRegression, metrics, scalers
+
+# ── Visualization ───────────────────────────────────────────────────────────────
+plotly>=5.20.0                # Interactive charts (candlestick, MACD, RSI…)
+
+# ── Optional (for extended ML models) ─────────────────────────────────────────
+# tensorflow>=2.15.0          # Uncomment to enable LSTM deep-learning forecast
+# keras>=2.15.0
+# torch>=2.2.0                # Uncomment for PyTorch-based models
+# xgboost>=2.0.0              # Gradient boosting price predictor
